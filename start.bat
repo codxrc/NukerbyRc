@@ -1,5 +1,5 @@
 # start.bat
-title DARKNODE-NUKE v1.0
+title NukerCord v1.0
 
 python main.py
 
