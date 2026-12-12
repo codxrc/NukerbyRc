@@ -1,6 +1,6 @@
 # ══════════════════════════════════════════════════════
-#  DarkNode-NUKE  v1.0.0  --  by 6js3
-#  discord.gg/cxi  |  github.com/6js3
+#  NukerCord  v1.0.0  --  by Rc
+#  discord.gg/nukerscord  |  
 # ══════════════════════════════════════════════════════
 
 import os, sys, time, random, asyncio, json, re, webbrowser
@@ -21,12 +21,12 @@ init(autoreset=True)
 
 NO_BAN_KICK_ID = []
 
-PUB         = "# ||@everyone|| GET NUKED BY DARKNODE   [join now!](https://discord.gg/cxi)"
-PUB_SHORT   = "# ||@everyone|| # GET NUKED BY DARKNODE | discord.gg/cxi"
-DISCORD_URL = "https://discord.gg/cxi"
-GITHUB_URL  = "https://github.com/6js3"
-RAID_NAME   = "NUKED-BY-DARKNODE"
-TOOL_NAME   = "DARKNODE-NUKE"
+PUB         = "# ||@everyone|| GET NUKED BY NukersCord   [join now!](https://discord.gg/sr8mcCm2B6)"
+PUB_SHORT   = "# ||@everyone|| # GET NUKED BY NukersCord | discord.gg/sr8mcCm2B6"
+DISCORD_URL = "https://discord.gg/sr8mcCm2B6"
+GITHUB_URL  = ""
+RAID_NAME   = "NUKED-BY-NukersCord"
+TOOL_NAME   = "NukersCord"
 
 AUTO_RAID_CONFIG = {
     "channel_type"   : "text",
@@ -37,33 +37,33 @@ AUTO_RAID_CONFIG = {
 }
 
 EMBED_CONFIG = {
-    "title"      : "\U0001f480  __DARKNODE-NUKE__",
+    "title"      : "\U0001f480  __Nukers-Cord__",
     "description": (
-        "**Ton serveur vient d'\u00eatre raid par DARKNODE-NUKE.**\n\n"
+        "**Ton serveur vient d'\u00eatre raid par NukersCord.**\n\n"
         "_ _\n"
-        "**> discord.gg/cxi**\n"
-        "**> github.com/6js3**\n"
+        "**> discord.gg/sr8mcCm2B6**\n"
+        "**> github.com/codexrc**\n"
         "_ _\n"
         "||@everyone||"
     ),
     "color"      : 0xFF0000,
     "message"    : f"||@everyone||  {PUB}",
     "image"      : "https://media.discordapp.net/attachments/1471977538648674478/1477637266791727155/c51ca65be8fa86b4b8f29a7d15dce335_1.webp",
-    "footer"     : "discord.gg/cxi  |  github.com/6js3",
+    "footer"     : "discord.gg/sr8mcCm2B6 |  github.com/codexrc",
     "fields"     : [
-        {"name": "\U0001f517 __Discord__", "value": "**discord.gg/cxi**", "inline": True},
+        {"name": "\U0001f517 __Discord__", "value": "**discord.gg/sr8mcCm2B6**", "inline": True},
         {"name": "\U0001f431 __Github__",  "value": "**github.com/6js3**",   "inline": True},
-        {"name": "\u26a1 __Tool__",        "value": "**DARKNODE-NUKE v1.0.0**",       "inline": True},
+        {"name": "\u26a1 __Tool__",        "value": "**NukersCord v1.0.0**",       "inline": True},
     ],
 }
 
-WEBHOOK_CONFIG = {"default_name": "DARKNODE-NUKE"}
+WEBHOOK_CONFIG = {"default_name": "NukersCord"}
 SERVER_CONFIG  = {
-    "new_name"       : "NUKED BY DARKNODE-NUKE",
+    "new_name"       : "NUKED BY NukersCord",
     "new_icon"       : "",
-    "new_description": "discord.gg/cxi",
+    "new_description": "NukersCord Run Community",
 }
-BOT_PRESENCE = {"type": "playing", "text": "discord.gg/cxi"}
+BOT_PRESENCE = {"type": "playing", "text": "Faster than light ⚡️"}
 
 # ── palette ────────────────────────────────────────────
 import colorsys
@@ -311,21 +311,22 @@ def _get_guild(sid: str):
 
 # ── banner ─────────────────────────────────────────────
 _ART = [
-    r"██████╗  █████╗ ██████╗ ██╗  ██╗",
-    r"██╔══██╗██╔══██╗██╔══██╗██║ ██╔╝",
-    r"██║  ██║███████║██████╔╝█████╔╝ ",
-    r"██║ ██╔╝██╔══██║██╔══██╗██╔═██╗ ",
-    r"█████╔╝ ██║  ██║██║  ██║██║  ██╗",
-    r"╚════╝  ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝",
+    r"███╗   ██╗██╗   ██╗██╗  ██╗███████╗██████╗ ███████╗",
+    r"████╗  ██║██║   ██║██║ ██╔╝██╔════╝██╔══██╗██╔════╝",
+    r"██╔██╗ ██║██║   ██║█████╔╝ █████╗  ██████╔╝███████╗",
+    r"██║╚██╗██║██║   ██║██╔═██╗ ██╔══╝  ██╔══██╗╚════██║",
+    r"██║ ╚████║╚██████╔╝██║  ██╗███████╗██║  ██║███████║",
+    r"╚═╝  ╚═══╝ ╚═════╝ ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚══════╝",
 ]
 
 _ART2 = [
-    r"███╗   ██╗ ██████╗ ██████╗ ███████╗ ║               ",
-    r"████╗  ██║██╔═══██╗██╔══██╗██╔════╝ ║ by 6js3       ",
-    r"██╔██╗ ██║██║   ██║██║  ██║█████╗   ╠══════════════ ",
-    r"██║╚██╗██║██║   ██║██║  ██║██╔══╝   ║.gg/cxi ",
-    r"██║ ╚████║╚██████╔╝██████╔╝███████╗ ╠══════════════ ",
-    r"╚═╝  ╚═══╝ ╚═════╝ ╚═════╝ ╚══════╝ ║               ",
+    r" ██████╗ ██████╗ ██████╗ ██████╗ ║               ",
+    r"██╔════╝██╔═══██╗██╔══██╗██╔══██╗ ║ by Rc       ",
+    r"██║     ██║   ██║██████╔╝██║    ██║ ╠══════════════ ",
+    r"██║     ██║   ██║██╔══██╗██║    ██║ ║.☣ Nukers Cord ☣ ",
+    r"╚██████╗╚██████╔╝██║  ██║██████╔╝ ╠══════════════ ",
+    r" ╚═════╝ ╚═════╝ ╚═╝  ╚═╝╚═════╝  ║               ",
+]
 ]
 
 
