@@ -1359,4 +1359,4 @@ async def on_message(message: discord.Message):
 
 if __name__ == "__main__":
 
-    bot.run(bot_token, log_handler=None)
+    bot.run(bot_token)
